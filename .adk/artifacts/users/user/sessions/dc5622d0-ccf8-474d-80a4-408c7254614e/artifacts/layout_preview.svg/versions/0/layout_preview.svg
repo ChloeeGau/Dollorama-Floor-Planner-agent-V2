@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 634 601" width="100%" height="100%">
+  <rect width="634" height="601" fill="#f8f9fa" />
+  <rect x="80" y="80" width="474" height="441" fill="none" stroke="#343a40" stroke-width="5" />
+  <rect x="80" y="80" width="474" height="40" fill="#00853e" />
+  <text x="317.0" y="105" font-family="Arial" font-size="18" font-weight="bold" fill="#ffd100" text-anchor="middle">DOLLARAMA - THE VISUAL LAYOUT RENDERER</text>
+  <path d="M 180 60 L 180 90" stroke="#e03131" stroke-width="4" marker-end="url(#arrow)" />
+  <path d="M 454 60 L 454 90" stroke="#2b8a3e" stroke-width="4" marker-end="url(#arrow)" />
+  <text x="180" y="50" font-family="Arial" font-size="12" font-weight="bold" fill="#e03131" text-anchor="middle">IN</text>
+  <text x="454" y="50" font-family="Arial" font-size="12" font-weight="bold" fill="#2b8a3e" text-anchor="middle">OUT</text>
+  <rect x="412" y="130" width="142" height="110" fill="#b2f2bb" stroke="#2b8a3e" stroke-dasharray="5,5" />
+  <text x="483.0" y="185.0" font-family="Arial" font-size="12" font-weight="bold" fill="#2b8a3e" text-anchor="middle">[FLEX] Seasonal Zone (20%)</text>
+  <rect x="100" y="130" width="40" height="30" fill="#ff6b6b" rx="4" />
+  <text x="120.0" y="150" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">POS-1</text>
+  <rect x="155" y="130" width="40" height="30" fill="#ff6b6b" rx="4" />
+  <text x="175.0" y="150" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">POS-2</text>
+  <rect x="210" y="130" width="40" height="30" fill="#ff6b6b" rx="4" />
+  <text x="230.0" y="150" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">POS-3</text>
+  <rect x="265" y="130" width="40" height="30" fill="#ff6b6b" rx="4" />
+  <text x="285.0" y="150" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">POS-4</text>
+  <rect x="320" y="130" width="40" height="30" fill="#ff6b6b" rx="4" />
+  <text x="340.0" y="150" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">POS-5</text>
+  <rect x="375" y="130" width="40" height="30" fill="#ff6b6b" rx="4" />
+  <text x="395.0" y="150" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">POS-6</text>
+  <path d="M 110 180 Q 180 160 230 180 T 330 180" fill="none" stroke="#339af0" stroke-width="6" stroke-dasharray="8,4" />
+  <text x="220" y="170" font-family="Arial" font-size="11" font-weight="bold" fill="#339af0">15-Person Serpentine Queue</text>
+  <rect x="93.38461538461539" y="240" width="25" height="241" fill="#4dabf7" rx="2" />
+  <text x="105.88461538461539" y="255" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">A1</text>
+  <text x="105.88461538461539" y="360.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 105.88461538461539 360.5)">Seasonal / Promo</text>
+  <rect x="131.76923076923077" y="240" width="25" height="241" fill="#4dabf7" rx="2" />
+  <text x="144.26923076923077" y="255" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">A2</text>
+  <text x="144.26923076923077" y="360.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 144.26923076923077 360.5)">Confectionery</text>
+  <rect x="170.15384615384616" y="240" width="25" height="241" fill="#4dabf7" rx="2" />
+  <text x="182.65384615384616" y="255" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">A3</text>
+  <text x="182.65384615384616" y="360.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 182.65384615384616 360.5)">Party Supplies</text>
+  <rect x="208.53846153846155" y="240" width="25" height="241" fill="#4dabf7" rx="2" />
+  <text x="221.03846153846155" y="255" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">A4</text>
+  <text x="221.03846153846155" y="360.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 221.03846153846155 360.5)">Stationery</text>
+  <rect x="246.92307692307693" y="240" width="25" height="241" fill="#4dabf7" rx="2" />
+  <text x="259.4230769230769" y="255" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">A5</text>
+  <text x="259.4230769230769" y="360.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 259.4230769230769 360.5)">Health & Beauty</text>
+  <rect x="285.3076923076923" y="240" width="25" height="241" fill="#4dabf7" rx="2" />
+  <text x="297.8076923076923" y="255" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">A6</text>
+  <text x="297.8076923076923" y="360.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 297.8076923076923 360.5)">Electronics</text>
+  <rect x="323.69230769230774" y="240" width="25" height="241" fill="#4dabf7" rx="2" />
+  <text x="336.19230769230774" y="255" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">A7</text>
+  <text x="336.19230769230774" y="360.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 336.19230769230774 360.5)">Kitchenware</text>
+  <rect x="362.0769230769231" y="240" width="25" height="241" fill="#4dabf7" rx="2" />
+  <text x="374.5769230769231" y="255" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">A8</text>
+  <text x="374.5769230769231" y="360.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 374.5769230769231 360.5)">Cleaning / Soap</text>
+  <rect x="400.46153846153845" y="240" width="25" height="241" fill="#4dabf7" rx="2" />
+  <text x="412.96153846153845" y="255" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">A9</text>
+  <text x="412.96153846153845" y="360.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 412.96153846153845 360.5)">Hardware</text>
+  <rect x="438.8461538461538" y="240" width="25" height="241" fill="#4dabf7" rx="2" />
+  <text x="451.3461538461538" y="255" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">A10</text>
+  <text x="451.3461538461538" y="360.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 451.3461538461538 360.5)">Storage Bins</text>
+  <rect x="477.2307692307693" y="240" width="25" height="241" fill="#4dabf7" rx="2" />
+  <text x="489.7307692307693" y="255" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">A11</text>
+  <text x="489.7307692307693" y="360.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 489.7307692307693 360.5)">Seasonal / Promo</text>
+  <rect x="515.6153846153846" y="240" width="25" height="241" fill="#4dabf7" rx="2" />
+  <text x="528.1153846153846" y="255" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">A12</text>
+  <text x="528.1153846153846" y="360.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 528.1153846153846 360.5)">Confectionery</text>
+  <path d="M 120 200 H 514 V 501 H 120 Z" fill="none" stroke="#2b8a3e" stroke-width="3" stroke-dasharray="10,10" />
+</svg>

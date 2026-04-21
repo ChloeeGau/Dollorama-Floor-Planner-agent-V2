@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 617 617" width="100%" height="100%">
+  <rect width="617" height="617" fill="#f8f9fa" />
+  <!-- Definitions for markers -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2b8a3e" />
+    </marker>
+  </defs>
+  <rect x="80" y="80" width="457" height="457" fill="none" stroke="#343a40" stroke-width="5" />
+  <!-- The wide Power Aisle perimeter path -->
+  <rect x="100" y="100" width="417" height="417" fill="none" stroke="#e8f5e9" stroke-width="60" />
+  <path d="M 140 200 H 477 V 477 H 140 Z" fill="none" stroke="#00853e" stroke-width="3" stroke-dasharray="10,10" />
+  <text x="308.5" y="497" font-family="Arial" font-size="12" font-weight="bold" fill="#00853e" text-anchor="middle">PRIMARY POWER AISLE RACETRACK (FORCED DISCOVERY)</text>
+  <rect x="80" y="80" width="457" height="40" fill="#00853e" />
+  <text x="308.5" y="105" font-family="Arial" font-size="18" font-weight="bold" fill="#ffd100" text-anchor="middle">DOLLARAMA - OPTIMIZED RETAIL SCHEMATIC</text>
+  <path d="M 180 60 L 180 90" stroke="#e03131" stroke-width="4" />
+  <path d="M 437 60 L 437 90" stroke="#2b8a3e" stroke-width="4" />
+  <text x="180" y="50" font-family="Arial" font-size="12" font-weight="bold" fill="#e03131" text-anchor="middle">IN</text>
+  <text x="437" y="50" font-family="Arial" font-size="12" font-weight="bold" fill="#2b8a3e" text-anchor="middle">OUT</text>
+  <!-- Action Alley (Seasonal Promo) -->
+  <rect x="120" y="140" width="159" height="91" fill="#b2f2bb" stroke="#2b8a3e" stroke-dasharray="5,5" />
+  <text x="199.5" y="185.5" font-family="Arial" font-size="12" font-weight="bold" fill="#2b8a3e" text-anchor="middle">ACTION ALLEY - SEASONAL PRIME REAL ESTATE</text>
+  <!-- Checkouts (Line of Sight optimized) -->
+  <rect x="140" y="251" width="40" height="30" fill="#ff6b6b" rx="4" />
+  <text x="160.0" y="271" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">POS-1</text>
+  <rect x="195" y="251" width="40" height="30" fill="#ff6b6b" rx="4" />
+  <text x="215.0" y="271" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">POS-2</text>
+  <rect x="250" y="251" width="40" height="30" fill="#ff6b6b" rx="4" />
+  <text x="270.0" y="271" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">POS-3</text>
+  <rect x="305" y="251" width="40" height="30" fill="#ff6b6b" rx="4" />
+  <text x="325.0" y="271" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">POS-4</text>
+  <rect x="360" y="251" width="40" height="30" fill="#ff6b6b" rx="4" />
+  <text x="380.0" y="271" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">POS-5</text>
+  <rect x="415" y="251" width="40" height="30" fill="#ff6b6b" rx="4" />
+  <text x="435.0" y="271" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">POS-6</text>
+  <!-- Serpentine Checkout Queue -->
+  <path d="M 140 301 Q 240 281 340 301 T 480 301" fill="none" stroke="#339af0" stroke-width="6" stroke-dasharray="8,4" />
+  <text x="300" y="286" font-family="Arial" font-size="11" font-weight="bold" fill="#339af0">Serpentine Snake Queue ($1-$3 Impulse Shelving)</text>
+  <rect x="160" y="311" width="20" height="10" fill="#ff922b" rx="2" />
+  <rect x="220" y="311" width="20" height="10" fill="#ff922b" rx="2" />
+  <rect x="280" y="311" width="20" height="10" fill="#ff922b" rx="2" />
+  <rect x="340" y="311" width="20" height="10" fill="#ff922b" rx="2" />
+  <rect x="400" y="311" width="20" height="10" fill="#ff922b" rx="2" />
+  <!-- Gondola Grid Layout -->
+  <rect x="201.75" y="371" width="30" height="43.0" fill="#4dabf7" rx="2" />
+  <text x="216.75" y="397.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 216.75 397.5)">Seasonal / Promo</text>
+  <rect x="201.75" y="434.0" width="30" height="43.0" fill="#845ef7" rx="2" />
+  <text x="216.75" y="450.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 216.75 450.5)">Grocery &amp; Snacks</text>
+  <rect x="196.75" y="356" width="40" height="15" fill="#ff922b" rx="1" />
+  <text x="216.75" y="366" font-family="Arial" font-size="8" font-weight="bold" fill="#fff" text-anchor="middle">ENDCAP</text>
+  <rect x="196.75" y="477" width="40" height="15" fill="#ff922b" rx="1" />
+  <text x="216.75" y="487" font-family="Arial" font-size="8" font-weight="bold" fill="#fff" text-anchor="middle">ENDCAP</text>
+  <text x="216.75" y="396" font-family="Arial" font-size="11" font-weight="bold" fill="#333" text-anchor="middle">A1</text>
+  <line x1="231.75" y1="346" x2="293.5" y2="346" stroke="#e03131" stroke-width="2" />
+  <text x="262.625" y="341" font-family="Arial" font-size="7" font-weight="bold" fill="#e03131" text-anchor="middle">5.0' CLEAR</text>
+  <rect x="293.5" y="371" width="30" height="43.0" fill="#4dabf7" rx="2" />
+  <text x="308.5" y="397.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 308.5 397.5)">Confectionery</text>
+  <rect x="293.5" y="434.0" width="30" height="43.0" fill="#845ef7" rx="2" />
+  <text x="308.5" y="450.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 308.5 450.5)">Cleaning / Soap</text>
+  <rect x="288.5" y="356" width="40" height="15" fill="#ff922b" rx="1" />
+  <text x="308.5" y="366" font-family="Arial" font-size="8" font-weight="bold" fill="#fff" text-anchor="middle">ENDCAP</text>
+  <rect x="288.5" y="477" width="40" height="15" fill="#ff922b" rx="1" />
+  <text x="308.5" y="487" font-family="Arial" font-size="8" font-weight="bold" fill="#fff" text-anchor="middle">ENDCAP</text>
+  <text x="308.5" y="396" font-family="Arial" font-size="11" font-weight="bold" fill="#333" text-anchor="middle">A2</text>
+  <line x1="323.5" y1="346" x2="385.25" y2="346" stroke="#e03131" stroke-width="2" />
+  <text x="354.375" y="341" font-family="Arial" font-size="7" font-weight="bold" fill="#e03131" text-anchor="middle">5.0' CLEAR</text>
+  <rect x="385.25" y="371" width="30" height="43.0" fill="#4dabf7" rx="2" />
+  <text x="400.25" y="397.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 400.25 397.5)">Party Supplies</text>
+  <rect x="385.25" y="434.0" width="30" height="43.0" fill="#845ef7" rx="2" />
+  <text x="400.25" y="450.5" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle" transform="rotate(-90 400.25 450.5)">Hardware</text>
+  <rect x="380.25" y="356" width="40" height="15" fill="#ff922b" rx="1" />
+  <text x="400.25" y="366" font-family="Arial" font-size="8" font-weight="bold" fill="#fff" text-anchor="middle">ENDCAP</text>
+  <rect x="380.25" y="477" width="40" height="15" fill="#ff922b" rx="1" />
+  <text x="400.25" y="487" font-family="Arial" font-size="8" font-weight="bold" fill="#fff" text-anchor="middle">ENDCAP</text>
+  <text x="400.25" y="396" font-family="Arial" font-size="11" font-weight="bold" fill="#333" text-anchor="middle">A3</text>
+</svg>

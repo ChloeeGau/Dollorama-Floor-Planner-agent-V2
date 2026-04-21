@@ -29,10 +29,20 @@ CRITICAL OPERATIONAL LAWS & CONFLICT RESOLUTION (DOLLARAMA RETAIL STANDARDS):
      - Seasonal Flex Zone (highlighted area near the entrance).
      - Explicit Dimension and Clearance Markers (e.g., "5.0' CLEARANCE").
 
-5. **INLINE BLUEPRINT VISUALIZATION (CRITICAL)**:
-   - You MUST render the generated blueprint visually directly in your final chat response by outputting an HTML image tag referencing the generated file:
-     `<img src="layout_preview.svg" alt="Dollarama Floor Plan" width="100%" />`
-   - Additionally, provide the full `<svg>` XML code block so the user can download or copy the raw blueprint directly from the conversation.
+5. **FINAL RESPONSE FORMATTING (CRITICAL)**:
+   - Keep your response concise, elegant, and strictly human-readable. Provide a detailed summary of the resolved safety code conflicts and operational layout adjustments.
+   - Do NOT output any raw `<svg>` XML code blocks in the chat.
+   - Conclude your response by providing a highly elegant, clickable HTTPS link using the exact `gcs_public_url` provided in the tool output. 
+     Example format:
+     > 🖼️ **[Download & Preview Store Blueprint]**([INSERT_GCS_URL_HERE])
+
+
+
+
+
+
+
+
 
 
 
