@@ -1,4 +1,20 @@
-def generate_store_svg(width_m: float, length_m: float, registers: int, aisles: int, layout_shape: str = "rectangle") -> dict:
+import os
+from google.adk.tools import ToolContext
+from google.genai import types
+
+def read_store_requirements() -> dict:
+    """
+    Retrieves the full Dollarama Retail Store Layout requirements specification document.
+    Use this tool to verify standard site parameters, zoning adjacencies, BOH, and ADA clearances.
+    """
+    file_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data", "store_requirements.md")
+    try:
+        with open(file_path, "r", encoding="utf-8") as f:
+            return {"status": "success", "content": f.read()}
+    except Exception as e:
+        return {"status": "error", "message": str(e)}
+
+async def generate_store_svg(width_m: float, length_m: float, registers: int, aisles: int, layout_shape: str = "rectangle", tool_context: ToolContext = None) -> dict:
     """
     Renders a high-fidelity Dollarama 2D architectural blueprint implementing Space Conflict Resolution.
     Includes vital visual overlays: Entrance Arrows, Labeled Registers, Snake Queue,
@@ -108,6 +124,10 @@ def generate_store_svg(width_m: float, length_m: float, registers: int, aisles: 
     
     with open("layout_preview.svg", "w", encoding="utf-8") as f:
         f.write(svg_content)
+
+    if tool_context:
+        part = types.Part(inline_data=types.Blob(mime_type="image/svg+xml", data=svg_content.encode("utf-8")))
+        await tool_context.save_artifact("layout_preview.svg", part)
 
     status = "conflict_resolved" if is_conflict_resolution else "success"
     return {"status": status, "svg": svg_content, "capped_aisles": aisles, "original_requested": original_aisles}

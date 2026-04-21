@@ -9,10 +9,14 @@ This script provides the exact step-by-step flow for pitching the AI Agent to th
 **Presenter (You):** 
 > *"Let’s see what happens when a junior store manager tries to fit an impossible amount of inventory into a small footprint. We are going to ask the agent for 65 aisles inside a tiny 5,000 sq ft layout."*
 
-**Execute in Terminal:**
-```bash
-python3.13 agent.py
-```
+**Interactive Testing Prompts for ADK Web:**
+Copy and paste these exactly into the `adk web` dashboard chat:
+
+1. **The Standard Feasibility Request:**
+   > *"Please generate a layout for a new Dollarama store with a width of 30 meters, a length of 45 meters, 6 cash registers, and 15 merchandise aisles."*
+
+2. **The Impossible Constraint (Space Conflict Guardrail Test):**
+   > *"I have a tiny 5,000 sq ft footprint, and I want to squeeze in 65 merchandise aisles. Generate the layout and resolve any conflicts."*
 
 ---
 
@@ -31,11 +35,12 @@ Instead of failing or drawing a broken store, the agent automatically:
 ## Step 3: The "Wow" Moment (Visualizing the Blueprint)
 
 **Presenter (You):** 
-> *"Notice the visual overlays generated autonomously by the AI:"*
+> *"Notice the visual overlays generated autonomously by the AI. To view the full layout map, we will navigate to the **Artifacts tab** on the left dashboard menu."*
 
 - **Serpentine Queue:** Highlighted clearly in blue to handle front-end impulse rushes.
 - **Clearance Callouts:** Red marker text explicitly validating the "5.0' CLEARANCE".
 - **Racetrack Circulation:** A green loop path ensuring 100% floor utilization without backrooms.
+
 
 ---
 
@@ -43,3 +48,15 @@ Instead of failing or drawing a broken store, the agent automatically:
 
 **Presenter (You):** 
 > *"This proves that the agent isn't just a drawing tool—it's a true Retail Intelligence engine that inherently understands Dollarama’s operational laws, ADA compliance, and direct-to-shelf SKU density."*
+
+---
+
+## 🗣️ Appendix: Addressing "How does it get its data?"
+
+If an executive asks about integrating live store requirements or hosting the data in the cloud:
+
+**Presenter (You):**
+> *"For this live demonstration, the requirements specification is bundled as a zero-latency local file to guarantee absolute reliability and eliminate any network dependency risks.*
+> 
+> *When we deploy this to **Vertex AI Agent Engine** for production, we will connect the agent to a **Vertex AI Search Datastore** backed by Google Cloud Storage. That architecture allows our non-technical store managers to update requirement PDFs or leasing documents independently, without ever needing a developer to touch the agent's codebase."*
+

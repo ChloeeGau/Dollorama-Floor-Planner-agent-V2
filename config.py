@@ -3,7 +3,7 @@ MODEL = "gemini-3.1-pro-preview"
 
 # Vertex AI Integration Parameters
 PROJECT_ID = "analytics-demo-cg"
-LOCATION = "us-central1"
+LOCATION = "global"
 
 DEFAULT_PADDING = 40
 SCALE_FACTOR = 15
