@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.adk/
+layout_preview.svg
+.git/

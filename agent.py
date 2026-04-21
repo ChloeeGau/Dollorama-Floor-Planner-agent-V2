@@ -4,7 +4,7 @@ import asyncio
 from config import MODEL, PROJECT_ID, LOCATION
 
 os.environ["GOOGLE_CLOUD_PROJECT"] = PROJECT_ID
-os.environ["GOOGLE_CLOUD_LOCATION"] = "global"
+os.environ["GOOGLE_CLOUD_LOCATION"] = "us-central1"
 os.environ["GOOGLE_GENAI_USE_VERTEXAI"] = "True"
 
 from prompt import ROOT_PROMPT
