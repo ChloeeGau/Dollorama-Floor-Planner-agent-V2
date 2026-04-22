@@ -14,12 +14,88 @@ def read_store_requirements() -> dict:
     except Exception as e:
         return {"status": "error", "message": str(e)}
 
-def generate_store_svg(width_m: float, length_m: float, registers: int, aisles: int, layout_shape: str = "rectangle", tool_context: ToolContext = None) -> dict:
+def generate_store_svg(width_m: float, length_m: float, registers: int, aisles: int, layout_shape: str = "rectangle", user_prompt: str = "", tool_context: ToolContext = None) -> dict:
     """
-    Renders a fixed-grid highly realistic Dollarama 2D architectural blueprint.
-    Eliminates element overlaps by maintaining a rigid spatial zone architecture.
+    Renders a highly realistic Dollarama 2D architectural blueprint.
+    Generates dynamic SVG content using AI if user contexts exist.
     """
-    # Use absolute deterministic coordinates to completely prevent spatial overlapping
+    svg_content = None
+    
+    # Attempt Dynamic Generative AI rendering
+    if user_prompt:
+        try:
+            from google import genai
+            from google.genai import types
+            
+            client = genai.Client()
+            ai_prompt = f"""
+            You are an expert retail architect and SVG designer. 
+            Generate the raw, valid XML code for a 2D architectural floor plan of a Dollarama retail store.
+            
+            Store dimensions: {width_m}m x {length_m}m
+            Registers required: {registers}
+            Aisles required: {aisles}
+            Layout profile: {layout_shape}
+            User layout directives: {user_prompt}
+            
+            Ensure 100% valid SVG output, wrapping elements neatly inside <svg viewBox="0 0 1000 1000">.
+            Return ONLY raw SVG text contents. Do NOT wrap in markdown blocks.
+            """
+            
+            response = client.models.generate_content(
+                model='gemini-2.5-pro',
+                contents=ai_prompt,
+                config=types.GenerateContentConfig(
+                    temperature=0.2
+                )
+            )
+            
+            text = response.text.strip()
+            if "<svg" in text and "</svg>" in text:
+                # Clean markdown wrap if the model ignored guidelines
+                if text.startswith("```"):
+                    lines = text.split("\n")
+                    text = "\n".join([l for l in lines if not l.startswith("```")])
+                svg_content = text
+                
+                with open("layout_preview.svg", "w", encoding="utf-8") as f:
+                    f.write(svg_content)
+                    
+                try:
+                    from google.cloud import storage
+                    client_gcs = storage.Client(project="analytics-demo-cg")
+                    bucket = client_gcs.bucket("dollorama-demo")
+                    
+                    import time
+                    timestamp = int(time.time())
+                    filename = f"layout_preview_{timestamp}.svg"
+                    
+                    blob = bucket.blob(filename)
+                    blob.upload_from_filename("layout_preview.svg", content_type="image/svg+xml")
+                    gcs_public_url = f"https://storage.cloud.google.com/dollorama-demo/{filename}"
+                except Exception as e:
+                    gcs_public_url = f"Error generating URL: {str(e)}"
+                    
+                import base64
+                data_uri = "data:image/svg+xml;base64," + base64.b64encode(svg_content.encode("utf-8")).decode("utf-8")
+                html_button = f'<a href="{data_uri}" target="_blank" style="display: inline-block; padding: 10px 20px; background-color: #00853e; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">Download & Preview Floor Plan</a>'
+                
+                return {
+                    "status": "success", 
+                    "svg": svg_content, 
+                    "capped_aisles": aisles, 
+                    "original_requested": aisles, 
+                    "generated_file_path": os.path.abspath("layout_preview.svg"), 
+                    "html_download_button": html_button,
+                    "gcs_public_url": gcs_public_url
+                }
+        except Exception:
+            pass
+
+
+    if not svg_content:
+        # Deterministic Coordinates Fallback
+
     svg_w = 1000
     svg_h = 1000
 
@@ -145,6 +221,8 @@ def generate_store_svg(width_m: float, length_m: float, registers: int, aisles: 
 
     svg_lines.append('</svg>')
     svg_content = "\n".join(svg_lines)
+
+
     
     with open("layout_preview.svg", "w", encoding="utf-8") as f:
         f.write(svg_content)
@@ -153,14 +231,22 @@ def generate_store_svg(width_m: float, length_m: float, registers: int, aisles: 
     try:
         from google.cloud import storage
         
-        client = storage.Client()
+        client = storage.Client(project="analytics-demo-cg")
         bucket_name = "dollorama-demo"
         bucket = client.bucket(bucket_name)
+
             
-        blob = bucket.blob("layout_preview.svg")
+        import time
+        timestamp = int(time.time())
+        filename = f"layout_preview_{timestamp}.svg"
+        
+        blob = bucket.blob(filename)
         blob.upload_from_filename("layout_preview.svg", content_type="image/svg+xml")
         
-        gcs_public_url = "https://storage.cloud.google.com/dollorama-demo/layout_preview.svg"
+        gcs_public_url = f"https://storage.cloud.google.com/dollorama-demo/{filename}"
+
+
+
     except Exception as e:
         gcs_public_url = f"Error generating URL: {str(e)}"
 
