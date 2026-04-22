@@ -30,17 +30,22 @@ def generate_store_svg(width_m: float, length_m: float, registers: int, aisles: 
             client = genai.Client()
             ai_prompt = f"""
             You are an expert retail architect and SVG designer. 
-            Generate the raw, valid XML code for a 2D architectural floor plan of a Dollarama retail store.
+            Generate the raw, valid XML code for a premium, highly detailed, visually stunning CAD-style 2D architectural floor plan of a Dollarama store.
             
-            Store dimensions: {width_m}m x {length_m}m
-            Registers required: {registers}
-            Aisles required: {aisles}
-            Layout profile: {layout_shape}
-            User layout directives: {user_prompt}
+            CRITICAL CONSTRAINTS:
+            - DO NOT DRAW A STOCKROOM OR BACKROOM. 100% of footprint is active retail sales space.
+            - DRAW EXACTLY 8 Self-Checkout (SCO) Pods (green pods) and 3 long Manned Lanes.
+            - Draw individually detailed fixtures, shelves, distinct product groupings, and clear pathways. 
+            - Visual Aesthetic: Use Dollarama green (#00853e), yellow (#ffd100), white technical lines, clean modern fonts. 
             
-            Ensure 100% valid SVG output, wrapping elements neatly inside <svg viewBox="0 0 1000 1000">.
-            Return ONLY raw SVG text contents. Do NOT wrap in markdown blocks.
+            User Directives: {user_prompt}
+            Dimensions: {width_m}m x {length_m}m
             """
+
+            
+
+
+
             
             response = client.models.generate_content(
                 model='gemini-2.5-pro',
@@ -160,11 +165,21 @@ def generate_store_svg(width_m: float, length_m: float, registers: int, aisles: 
 
         # 5. Zone A: Checkout Terminals - Top Left
         svg_lines.append(f'  <!-- POS Registers -->')
-        for i in range(registers):
-            rx = 150 + (i * 65)
-            ry = 170
-            svg_lines.append(f'  <rect x="{rx}" y="{ry}" width="45" height="35" fill="{c_register}" rx="4" />')
-            svg_lines.append(f'  <text x="{rx + 22}" y="{ry + 22}" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">POS-{i+1}</text>')
+        svg_lines.append(f'  <!-- Hybrid Checkout Hub -->')
+        # 6 Self-Checkout (SCO) Pods
+        for i in range(6):
+            sx = 150 + (i * 45)
+            sy = 170
+            svg_lines.append(f'  <rect x="{sx}" y="{sy}" width="30" height="30" fill="#495057" rx="5" />')
+            svg_lines.append(f'  <text x="{sx + 15}" y="{sy + 18}" font-family="Arial" font-size="9" font-weight="bold" fill="#fff" text-anchor="middle">SCO</text>')
+
+        # 2 Manned Lanes
+        for j in range(2):
+            mx = 430 + (j * 70)
+            my = 165
+            svg_lines.append(f'  <rect x="{mx}" y="{my}" width="50" height="40" fill="{c_register}" rx="3" />')
+            svg_lines.append(f'  <text x="{mx + 25}" y="{my + 25}" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">M-LANE</text>')
+
 
         # 6. Serpentine Checkout Queue (Lined with low-profile impulse shelving)
         svg_lines.append(f'  <!-- Serpentine Impulse Line -->')

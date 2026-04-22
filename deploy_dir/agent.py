@@ -12,20 +12,25 @@ from sub_agents.layout_engine import generate_store_svg, read_store_requirements
 from google.adk.agents import Agent
 from google.adk.apps.app import App
 
-# The primary Gemini agent definition matching standard ADK developer protocol
+from sub_agents.geometry_agent import geometry_agent
+from sub_agents.merchandising_agent import merchandising_agent
+from sub_agents.compliance_agent import compliance_agent
+
 root_agent = Agent(
-    model=MODEL if MODEL else 'gemini-3.1-pro-preview',
+    model=MODEL if MODEL else 'gemini-2.5-pro',
     name='floor_planner_agent',
-    description="Expert architectural floor planner for Dollarama new store layouts.",
+    description="Supervisor routing spatial designs comfortably.",
     instruction=ROOT_PROMPT,
-    tools=[read_store_requirements, generate_store_svg],
+    tools=[read_store_requirements],
+    sub_agents=[geometry_agent, merchandising_agent, compliance_agent]
 )
 
-# Standard entry point mapping for the official web evaluation GUI dashboard scanner
+
+
 app = App(
     name="dollarama_planner",
     root_agent=root_agent,
 )
 
 if __name__ == "__main__":
-    print(f"--- 🚀 Local Execution: Use 'python3 -m google.adk.cli web .' to test in dashboard ---")
+    print("Multi-agent orchestrator online.")
