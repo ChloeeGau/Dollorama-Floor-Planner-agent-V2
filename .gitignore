@@ -4,3 +4,5 @@ __pycache__/
 .adk/
 layout_preview.svg
 .git/
+*.pdf
+
