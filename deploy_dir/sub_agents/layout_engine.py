@@ -152,9 +152,8 @@ def generate_store_svg(width_m: float, length_m: float, registers: int, aisles: 
     # 9. Google Cloud Storage Upload Integration
     try:
         from google.cloud import storage
-        from config import PROJECT_ID
         
-        client = storage.Client(project=PROJECT_ID)
+        client = storage.Client()
         bucket_name = "dollorama-demo"
         bucket = client.bucket(bucket_name)
             
@@ -163,7 +162,8 @@ def generate_store_svg(width_m: float, length_m: float, registers: int, aisles: 
         
         gcs_public_url = "https://storage.cloud.google.com/dollorama-demo/layout_preview.svg"
     except Exception as e:
-        gcs_public_url = None
+        gcs_public_url = f"Error generating URL: {str(e)}"
+
 
     import base64
     data_uri = "data:image/svg+xml;base64," + base64.b64encode(svg_content.encode("utf-8")).decode("utf-8")

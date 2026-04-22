@@ -1,4 +1,0 @@
-google-cloud-storage
-
-
-google-cloud-aiplatform[adk,agent_engines]
